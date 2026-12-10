@@ -36,4 +36,4 @@ formulas and a dashboard to summarize regional and product performance.
 Microsoft Excel: Pivot Tables, SUMIFS, COUNTIFS, AVERAGEIF, IF, Charts
 
 # Video Walkthrough
-[Watch on LinkedIn](paste-your-link-here)
+[Watch on LinkedIn](https://lnkd.in/p/e2vzVWme)
