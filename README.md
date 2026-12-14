@@ -8,7 +8,7 @@ Cleaned a raw retail sales dataset (2015-2018) and built pivot tables,
 formulas and a dashboard to summarize regional and product performance.
 
 # Dashboard
-![Retail Sales Dashboard]([(Images/Dashboard.jpeg))
+![Retail Sales Dashboard]([([Images/Dashboard.jpeg](https://github.com/ATG4real/TXON_01/blob/03bc5fdab8b791e00ef13f6e30d3dcc7bb6943ab/Images/Dashboard.jpeg)))
 
 # Data Cleaning Steps
 1. Removed 60 exact duplicate rows
